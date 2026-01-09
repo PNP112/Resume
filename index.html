@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume - Panupong intarasarsai</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+
+  <header>
+    <nav class="navbar">
+      <div class="logo">RESUME</div>
+      <ul class="nav-links" id="navMenu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">☰</div>
+    </nav>
+  </header>
+
+  <section id="home" class="resume-container">
+    <img src="0.01.jpg" alt="Profile">
+    <h1>Panupong intarasarsai</h1>
+    <em>Department of Digital and Information Technology</em>
+    <em><br>Faculty of Engineering and Technology</em><br>
+    <a href="http://pim.ac.th">Panyapiwat Institute of Management</a>
+  </section>
+  <hr>
+
+  <section id="about" class="resume-section">
+    <h2 class="text-border">About Me</h2>
+    <em><p>Name: Len boss, born in Ayutthaya Province, Mueang District</p></em>
+  </section>
+
+  <section id="education" class="resume-section">
+    <h2 class="text-border">Education</h2>
+    <em><p>October 2025- PRESENT
+<br>PANYAPIWAT INSTITUTE OF MANAGEMENT
+<br>Faculty of Engineering and Technology
+<br>Major :Digital and Information Technology
+<br>GPAX : 2.62</p></em>
+  </section>
+
+  <section id="skills" class="resume-section">
+    <h2 class="text-border">Skills</h2>
+    <em><p>HTML / CSS
+      <br>Graphics
+      <br>Model 3D
+      <br>Design 3D
+    </p></em>
+  </section>
+
+  <section id="contact" class="resume-section">
+    <h2 class="text-border">Contact</h2>
+    <em><p>facebook<a href="https://www.facebook.com/?locale=th_TH">ภานุพงษ์ อินทรเสียหร่าย</a>
+      <br>GitHub<a href="https://github.com/PNP112">GitHub</a>
+    </p>
+    Email PHP112@gmail.com
+    <br>phone 095-000-0000</em>
+  </section>
+
+  <!-- ✅ Toggle Menu Script -->
+  <script>
+    const hamburger = document.getElementById("hamburger");
+    const navMenu = document.getElementById("navMenu");
+
+    hamburger.addEventListener("click", () => {
+      navMenu.classList.toggle("active");
+    });
+  </script>
+
+</body>
+
+</html>
